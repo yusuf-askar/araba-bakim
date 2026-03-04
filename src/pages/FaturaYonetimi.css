@@ -1,0 +1,208 @@
+/* filepath: c:\\Users\\mehme\\Desktop\\araba-bakim\\src\\pages\\FaturaYonetimi.css */
+.fatura-yonetimi-container {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  background-color: #f8f9fa; /* Light background for the page */
+}
+
+.page-header h2 {
+  font-weight: 600;
+  color: #333;
+}
+
+.card-header h1.h4 {
+  font-weight: 600;
+}
+
+.table th {
+  font-weight: 600;
+  font-size: 0.85rem; /* Slightly smaller table headers */
+  background-color: #e9ecef; /* Light grey for table header */
+  border-bottom-width: 1px;
+}
+
+.table td {
+  font-size: 0.8rem;
+  vertical-align: middle;
+}
+
+.badge-success-soft {
+  background-color: rgba(40, 167, 69, 0.15); /* Softer success green */
+  color: #28a745 !important;
+  padding: 0.4em 0.7em;
+  font-size: 0.75em;
+  font-weight: 500;
+}
+
+.badge-warning-soft {
+  background-color: rgba(255, 193, 7, 0.15); /* Softer warning yellow */
+  color: #ffc107 !important;
+  padding: 0.4em 0.7em;
+  font-size: 0.75em;
+  font-weight: 500;
+}
+
+.btn-sm {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem; /* Smaller buttons */
+}
+
+.btn-sm i {
+  margin-right: 4px;
+}
+
+.btn-sm svg {
+  margin-right: 0.3rem;
+}
+
+.btn-success-soft {
+    color: #28a745;
+    background-color: rgba(40, 167, 69, 0.1);
+    border-color: rgba(40, 167, 69, 0.2);
+}
+.btn-success-soft:hover {
+    color: #fff;
+    background-color: #28a745;
+    border-color: #218838;
+}
+
+.btn-warning-soft {
+    color: #ffc107;
+    background-color: rgba(255, 193, 7, 0.1);
+    border-color: rgba(255, 193, 7, 0.2);
+}
+.btn-warning-soft:hover {
+    color: #212529;
+    background-color: #ffc107;
+    border-color: #e0a800;
+}
+
+.btn-info-soft {
+    color: #17a2b8;
+    background-color: rgba(23, 162, 184, 0.1);
+    border-color: rgba(23, 162, 184, 0.2);
+}
+.btn-info-soft:hover {
+    color: #fff;
+    background-color: #17a2b8;
+    border-color: #138496;
+}
+
+.input-group-text {
+    font-size: 0.875rem; /* Match form-control-sm */
+}
+
+.react-select__control {
+    min-height: 31px !important; /* For react-select */
+    height: 31px !important;
+    font-size: 0.875rem !important;
+}
+.react-select__value-container {
+    height: 31px !important;
+    padding: 0 8px !important;
+}
+.react-select__input {
+    margin: 0px !important;
+}
+.react-select__indicator-separator {
+    display: none !important;
+}
+.react-select__indicators {
+    height: 31px !important;
+}
+.react-select__option {
+    font-size: 0.875rem !important;
+}
+
+/* Modal Styling */
+.modal-dialog {
+    max-width: 700px; /* Wider modal for details */
+}
+
+.modal-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.modal-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.modal-body h6 {
+    font-weight: 600;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    color: #007bff;
+}
+
+.modal-body .list-group-item {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+}
+
+.modal-body p {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.modal.fade.show {
+  background-color: rgba(0,0,0,0.4);
+}
+
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
+
+.text-primary {
+    color: #007bff !important;
+}
+
+.mr-1 { margin-right: 0.25rem !important; }
+.mr-2 { margin-right: 0.5rem !important; }
+.ml-2 { margin-left: 0.5rem !important; }
+.mb-3 { margin-bottom: 1rem !important; }
+.py-3 { padding-top: 1rem !important; padding-bottom: 1rem !important; }
+.py-5 { padding-top: 3rem !important; padding-bottom: 3rem !important; }
+
+/* Ensure Bootstrap classes are available or define them if not using Bootstrap globally */
+.container-fluid { width: 100%; padding-right: 15px; padding-left: 15px; margin-right: auto; margin-left: auto; }
+.card { position: relative; display: flex; flex-direction: column; min-width: 0; word-wrap: break-word; background-color: #fff; background-clip: border-box; border: 1px solid rgba(0,0,0,.125); border-radius: .25rem; }
+.card-body { flex: 1 1 auto; padding: 1.25rem; }
+.card-header { padding: .75rem 1.25rem; margin-bottom: 0; background-color: rgba(0,0,0,.03); border-bottom: 1px solid rgba(0,0,0,.125); }
+.shadow-sm { box-shadow: 0 .125rem .25rem rgba(0,0,0,.075)!important; }
+.text-center { text-align: center!important; }
+.text-danger { color: #dc3545!important; }
+.text-muted { color: #6c757d!important; }
+.lead { font-size: 1.25rem; font-weight: 300; }
+.table-responsive { display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table { width: 100%; margin-bottom: 1rem; color: #212529; }
+.table-hover tbody tr:hover { color: #212529; background-color: rgba(0,0,0,.075); }
+.table-striped tbody tr:nth-of-type(odd) { background-color: rgba(0,0,0,.05); }
+.table-sm th, .table-sm td { padding: .3rem; }
+.align-middle { vertical-align: middle!important; }
+.thead-light th { color: #495057; background-color: #e9ecef; border-color: #dee2e6; }
+.badge { display: inline-block; padding: .25em .4em; font-size: 75%; font-weight: 700; line-height: 1; text-align: center; white-space: nowrap; vertical-align: baseline; border-radius: .25rem; }
+.badge-pill { padding-right: .6em; padding-left: .6em; border-radius: 10rem; }
+.row { display: flex; flex-wrap: wrap; margin-right: -15px; margin-left: -15px; }
+.col-md-4, .col-md-6, .col-md-8 { position: relative; width: 100%; padding-right: 15px; padding-left: 15px; }
+@media (min-width: 768px) {
+  .col-md-4 { flex: 0 0 33.333333%; max-width: 33.333333%; }
+  .col-md-6 { flex: 0 0 50%; max-width: 50%; }
+  .col-md-8 { flex: 0 0 66.666667%; max-width: 66.666667%; }
+}
+.input-group { position: relative; display: flex; flex-wrap: wrap; align-items: stretch; width: 100%; }
+.input-group-prepend { display: flex; }
+.input-group-prepend .input-group-text { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.input-group-text { display: flex; align-items: center; padding: .375rem .75rem; margin-bottom: 0; font-size: 1rem; font-weight: 400; line-height: 1.5; color: #495057; text-align: center; white-space: nowrap; background-color: #e9ecef; border: 1px solid #ced4da; border-radius: .25rem; }
+.form-control { display: block; width: 100%; height: calc(1.5em + .75rem + 2px); padding: .375rem .75rem; font-size: 1rem; font-weight: 400; line-height: 1.5; color: #495057; background-color: #fff; background-clip: padding-box; border: 1px solid #ced4da; border-radius: .25rem; transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out; }
+.form-control-sm { height: calc(1.5em + .5rem + 2px); padding: .25rem .5rem; font-size: .875rem; line-height: 1.5; border-radius: .2rem; }
+.modal.d-block { display: block; }
+.modal-dialog-centered { display: flex; align-items: center; min-height: calc(100% - 1rem); }
+@media (min-width: 576px) { .modal-dialog-centered { min-height: calc(100% - 3.5rem); } }
+.close { float: right; font-size: 1.5rem; font-weight: 700; line-height: 1; color: #000; text-shadow: 0 1px 0 #fff; opacity: .5; }
+.close:hover { color: #000; text-decoration: none; opacity: .75; }
+.modal-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; padding: .75rem; border-top: 1px solid #dee2e6; border-bottom-right-radius: calc(.3rem - 1px); border-bottom-left-radius: calc(.3rem - 1px); }
+.btn-secondary { color: #fff; background-color: #6c757d; border-color: #6c757d; }
+.btn-secondary:hover { color: #fff; background-color: #5a6268; border-color: #545b62; }

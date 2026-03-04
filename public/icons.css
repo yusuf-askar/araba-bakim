@@ -1,0 +1,57 @@
+/* Text-based icon font */
+@font-face {
+  font-family: 'CustomIcons';
+  src: local('Arial');
+  font-weight: normal;
+  font-style: normal;
+}
+
+[class^="icon-"]:before,
+[class*=" icon-"]:before {
+  font-family: "CustomIcons";
+  font-style: normal;
+  font-weight: normal;
+  display: inline-block;
+  text-decoration: inherit;
+  width: 1em;
+  text-align: center;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1em;
+}
+
+/* Emoji icon definitions */
+.icon-menu:before { content: "≡"; }
+.icon-dashboard:before { content: "📊"; }
+.icon-search:before { content: "🔍"; }
+.icon-car:before { content: "🚗"; }
+.icon-tools:before { content: "🔧"; }
+.icon-users:before { content: "👥"; }
+.icon-box:before { content: "📦"; }
+.icon-invoice:before { content: "💰"; }
+.icon-bell:before { content: "🔔"; }
+.icon-settings:before { content: "⚙️"; }
+.icon-plus:before { content: "+"; }
+.icon-edit:before { content: "✏️"; }
+.icon-delete:before { content: "❌"; }
+.icon-check:before { content: "✓"; }
+.icon-warning:before { content: "⚠️"; }
+.icon-error:before { content: "❗"; }
+.icon-info:before { content: "ℹ️"; }
+.icon-loading:before { content: "⏳"; }
+.icon-right:before { content: "➡️"; }
+.icon-left:before { content: "⬅️"; }
+.icon-up:before { content: "⬆️"; }
+.icon-down:before { content: "⬇️"; }
+.icon-eye:before { content: "👁️"; }
+.icon-eye-slash:before { content: "🙈"; }
+
+/* Loading animation */
+.icon-loading {
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

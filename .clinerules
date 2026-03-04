@@ -1,0 +1,119 @@
+# Araba Bakım ve Ekspertiz Takip Sistemi - Proje İstihbaratı
+
+## Kritik Proje Bilgileri
+
+### 🔐 Kimlik Bilgileri
+- **Test Kullanıcısı**: admin/admin123
+- **Veritabanı**: NeDB (dosya tabanlı, NoSQL)
+- **9 Koleksiyon**: kullanicilar, musteriler, araclar, bakim, bakim_detay, stok, faturalar, hatirlatmalar
+
+### 🏗️ Teknik Mimari Kalıpları
+
+#### Electron + React Yapılandırması
+- **Routing**: HashRouter kullanılır (BrowserRouter production'da sorun çıkarır)
+- **IPC İletişimi**: preload.js üzerinden güvenli API exposure
+- **Build**: Webpack + electron-builder (NSIS installer)
+- **CSP**: Production'da devre dışı (Content Security Policy kaldırıldı)
+
+#### Dosya Yapısı Standartları
+```
+src/
+├── components/     # Reusable UI bileşenleri
+├── pages/         # Route bazlı sayfalar
+├── context/       # React context (AuthContext)
+├── styles/        # CSS dosyaları
+public/
+├── electron.js    # Main process
+├── preload.js     # IPC bridge
+database/          # NeDB koleksiyonları (.db dosyaları)
+```
+
+### 🔧 Geliştirme Kalıpları
+
+#### Production Build Çözümleri
+1. **Module Resolution**: `node_modules` production'a dahil edilir
+2. **Relative Paths**: Webpack publicPath "./" olarak ayarlanır
+3. **Dev Dependencies**: electron-is-dev manuel implementasyon
+4. **Static Assets**: icons.css manuel kopyalama gerekir
+
+#### Kod Organizasyonu
+- **Sayfa Bileşenleri**: `/pages` klasöründe, route adıyla eşleşen dosya adları
+- **Styling**: Hem global (`App.css`) hem sayfa-özel CSS dosyaları
+- **Database Access**: IPC kanalları üzerinden asenkron operasyonlar
+
+### 🎯 Kullanıcı Deneyimi Tercihleri
+
+#### Arayüz Standartları
+- **Navigation**: [`Header.js`](src/components/Header.js:1) + [`Sidebar.js`](src/components/Sidebar.js:1) kombinasyonu
+- **Form Validation**: Client-side validasyon
+- **Responsive**: Desktop-first tasarım (Electron hedefli)
+
+#### İş Akışı Kalıpları
+- **Login Flow**: AuthContext ile global state yönetimi
+- **CRUD Operations**: Standart Create/Read/Update/Delete pattern
+- **Data Flow**: React useState + useEffect hooks
+
+### 🚨 Bilinen Sınırlamalar ve Çözümler
+
+#### Güvenlik Konuları
+- **Şifre Storage**: Şu anda plain text (hash'leme gerekli)
+- **Node Integration**: Production'da güvenlik riski
+- **Context Isolation**: Gelecek güncellemede aktivasyonu öneriliyor
+
+#### Performance Notları
+- **NeDB Limitations**: Büyük dataset'lerde yavaşlayabilir
+- **Memory Usage**: Electron overhead göz önünde bulundurulmalı
+- **Startup Time**: Database initialization süresi
+
+### 📋 Test Stratejisi
+
+#### Mevcut Test Durumu
+- **Unit Tests**: Henüz yazılmamış
+- **Integration Tests**: Manuel test yapılıyor
+- **E2E Tests**: Production build ile manual verification
+- **Code Quality**: ✅ CSS vendor prefix compliance sağlandı
+
+#### Önerilen Test Yaklaşımı
+- **Jest**: React component testing
+- **Electron Testing**: Spectron veya similar tool
+- **Database**: Mock NeDB instances
+- **CSS Linting**: Vendor prefix ve modern CSS standartları kontrolü
+
+### 🔄 Günceleme Kalıpları
+
+#### Memory Bank Maintenance
+- **progress.md**: Her major milestone sonrası güncelle
+- **activeContext.md**: Session başında ve sonunda
+- **systemPatterns.md**: Yeni pattern keşfinde
+
+#### Version Control
+- **Semantic Versioning**: Major.Minor.Patch
+- **Build Artifacts**: `dist/` klasörü `.gitignore`'da
+- **Database Files**: Development ve production ayrımı
+
+### 🎨 UI/UX Consistency
+
+#### Icon Usage
+- **Icons**: CSS classes ile implement ([`public/icons.css`](public/icons.css:1))
+- **Theming**: CSS variables kullanımı öneriliyor
+- **Layout**: Consistent header/sidebar layout
+
+#### Form Patterns
+- **Input Validation**: Real-time feedback
+- **Error Handling**: User-friendly error messages
+- **Loading States**: Async operations için loading indicators
+
+## Öğrenilen Dersler
+
+### Production Deployment
+1. **Electron Routing**: File:// protocol ile BrowserRouter çalışmaz
+2. **Asset Loading**: Relative paths kritik önemde
+3. **Security vs Functionality**: CSP bazen functionality engelleyebilir
+
+### Development Workflow
+1. **Hot Reload**: Webpack dev server browser açmasını engelle
+2. **Database**: Development'ta test data'yı koruma
+3. **Build Time**: NSIS installer creation zaman alıcı
+
+Bu dosya, proje üzerinde çalışırken keşfedilen önemli pattern'ları ve öğrenilen dersleri saklar.
+Proje geliştikçe yeni insight'lar eklenmelidir.

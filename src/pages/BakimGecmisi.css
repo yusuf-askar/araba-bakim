@@ -1,0 +1,153 @@
+.bakim-gecmisi-container {
+    padding-top: 20px;
+    padding-bottom: 40px;
+  }
+  
+  .page-header {
+    border-bottom: 1px solid #dee2e6;
+    padding-bottom: 15px;
+  }
+  
+  .page-header h2 {
+    color: #343a40;
+    font-weight: 600;
+  }
+  
+  .page-header h2 .fas {
+    margin-right: 10px;
+    color: #007bff;
+  }
+  
+  .arac-info-header {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+    border: 1px solid #e9ecef;
+  }
+  
+  .arac-info-header p {
+    margin-bottom: 5px;
+    font-size: 0.95rem;
+  }
+  
+  .arac-info-header strong {
+    color: #495057;
+  }
+  
+  .loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    color: #6c757d;
+  }
+  
+  .spinner {
+    border: 4px solid #f3f3f3; /* Light grey */
+    border-top: 4px solid #007bff; /* Blue */
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin-bottom: 15px;
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  .accordion-item {
+    margin-bottom: 10px;
+    border-radius: 0.3rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  }
+  
+  .accordion-header .accordion-button {
+    font-weight: 500;
+    color: #212529;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: calc(0.3rem - 1px) calc(0.3rem - 1px) 0 0;
+    padding: 1rem 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .accordion-header .accordion-button:not(.collapsed) {
+    color: #0056b3;
+    background-color: #e7f1ff;
+    box-shadow: inset 0 -1px 0 rgba(0,0,0,.125);
+  }
+  
+  .accordion-button .bakim-tarihi {
+    font-weight: bold;
+    min-width: 120px;
+  }
+  .accordion-button .bakim-km {
+    color: #495057;
+    min-width: 150px;
+    text-align: center;
+  }
+  .accordion-button .bakim-tutar {
+    font-weight: bold;
+    color: #28a745;
+    min-width: 120px;
+    text-align: right;
+  }
+  
+  .accordion-body {
+    padding: 1.25rem;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-top: 0;
+    border-radius: 0 0 calc(0.3rem - 1px) calc(0.3rem - 1px);
+  }
+  
+  .accordion-body h5 {
+    color: #007bff;
+    margin-top: 10px;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+  }
+  
+  .accordion-body h5 .fas {
+    margin-right: 8px;
+  }
+  
+  .accordion-body p {
+    margin-bottom: 10px;
+    color: #495057;
+    line-height: 1.6;
+  }
+  
+  .list-group-item {
+    padding: 0.75rem 1rem;
+    border-color: #e9ecef;
+  }
+  
+  .list-group-item strong {
+    display: block;
+    margin-bottom: 2px;
+  }
+  
+  .list-group-item small {
+    color: #6c757d;
+    font-size: 0.85em;
+  }
+  
+  .badge.bg-primary {
+    background-color: #007bff !important;
+  }
+  
+  .alert-info .fas, .alert-danger .fas {
+    margin-right: 8px;
+  }
+  
+  .btn-primary .fas, .btn-secondary .fas, .btn-outline-secondary .fas {
+    margin-right: 5px;
+  }
+  
